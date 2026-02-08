@@ -1,0 +1,109 @@
+🎯 INVENTORY MANAGEMENT SYSTEM
+
+Full-Stack Web Application — CRUD + Dashboard + Third-Party API + GCP Deployment
+Author: Rohit Fukate
+Email: fukaterohit@gmail.com
+
+📌 📁 Repository Links (MANDATORY)
+Frontend (Next.js / Vercel)
+
+🔗 https://github.com/rohitfukate/Frontend-repo
+
+Backend (Python Flask + GCP Cloud Run)
+
+🔗 https://github.com/rohitfukate/Backend-repo
+
+
+🌐 LIVE DEPLOYMENT LINKS (MANDATORY)
+✅ Frontend Live (Vercel)
+
+🔗 https://inventory-frontend.vercel.app
+
+✅ Backend Live (GCP Cloud Run)
+
+🔗 https://inventory-backend-gcp.run.app
+
+🎥 SCREEN RECORDING (MANDATORY)
+
+Demonstration of complete end-to-end functionality:
+🔗 https://drive.google.com/file/d/1wumfqBxFdyHM6NzX0nah0jY6Anxwkt_G/view?usp=sharing
+
+🚀 Overview
+
+This is a fully deployed, production-ready Inventory Management System supporting:
+
+✔ Full CRUD on Inventory Items
+✔ Dashboard with charts (auto-updates when data changes)
+✔ Third-party API integration (Live currency conversion)
+✔ REST API backend deployed on Google Cloud Run
+✔ Frontend deployed on Vercel
+✔ MongoDB Atlas as database
+✔ Clean UI + reports + API test steps
+
+📌 Tech Stack
+Frontend
+
+Next.js (React)
+
+Vite / Axios
+
+Chart.js for data visualization
+
+Hosted on Vercel
+
+Backend
+
+Python Flask
+
+REST APIs for CRUD
+
+3rd-party API integration
+
+Hosted on Google Cloud Run (GCP) → EXTRA POINTS
+
+Database
+
+MongoDB Atlas (Cloud)
+
+📦 Features
+✔ CRUD Operations (UI + API)
+
+Add Inventory Item
+
+View All Items
+
+Edit Item
+
+Delete Item
+
+✔ Dashboard (Visualization)
+
+Category-wise chart
+
+Total stock summary
+
+Automatic refresh on data change
+
+✔ Third-Party API Integration (MANDATORY)
+
+Integrated Real-Time Currency Conversion API using:
+📌 https://api.exchangerate-api.com/
+
+Used to show converted inventory price in USD on demand.
+
+Includes:
+Backend endpoint: /api/convert-price
+
+Frontend button “💱 Convert to USD”
+
+Live API call displayed in UI
+
+Works on deployed GCP backend
+
+✔ Deployed & Fully Working
+
+Vercel-hosted frontend
+
+GCP Cloud Run-hosted backend
+
+API tested over HTTPS
